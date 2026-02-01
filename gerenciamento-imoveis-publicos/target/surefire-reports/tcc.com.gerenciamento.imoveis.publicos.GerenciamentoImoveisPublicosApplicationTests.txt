@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: tcc.com.gerenciamento.imoveis.publicos.GerenciamentoImoveisPublicosApplicationTests
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 18.42 s -- in tcc.com.gerenciamento.imoveis.publicos.GerenciamentoImoveisPublicosApplicationTests
